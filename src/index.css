@@ -1,0 +1,15 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #F8F9FA;
+  color: #111827;
+}
+
+button,
+input {
+  font-family: inherit;
+}
