@@ -108,6 +108,44 @@
   transform: scale(0.98);
 }
 
+/* FILTROS DE DISPONIBILIDAD */
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.filtros button {
+  padding: 9px 16px;
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: var(--shadow-sm);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.filtros button:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.filtros button.activo {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+  box-shadow: 0 6px 16px -4px rgba(79, 70, 229, 0.45);
+}
+
+.filtros button:active {
+  transform: scale(0.98);
+}
+
 /* RESULTADOS */
 
 .resultados {
